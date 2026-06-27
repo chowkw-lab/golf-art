@@ -1,0 +1,117 @@
+<svg width="100%" viewBox="0 0 680 520" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Abstract golf art with golfer</title>
+<desc>Abstract geometric illustration of a golfer mid-swing on a course with rolling hills, a flag, ball flight arcs, and a daytime sky.</desc>
+<style>
+  .sky { fill: #87ceeb; }
+  .cloud { fill: #fff; opacity: 0.85; }
+  .hill1 { fill: #1b4332; }
+  .hill2 { fill: #2d6a4f; }
+  .hill3 { fill: #52b788; }
+  .sun { fill: #ffe066; }
+  .flag-pole { stroke: #333; stroke-width: 2; fill: none; }
+  .flag-fill { fill: #e63946; }
+  .arc { stroke: #e76f51; opacity: 0.45; fill: none; stroke-width: 2; stroke-dasharray: 6 4; }
+  .arc2 { stroke: #023e8a; opacity: 0.35; fill: none; stroke-width: 1.5; stroke-dasharray: 4 5; }
+  .hole { fill: #1a1a1a; }
+  .ball { fill: #ffffff; stroke: #aaa; stroke-width: 1; }
+  .body { fill: #2c3e50; }
+  .skin { fill: #f5cba7; }
+  .shirt { fill: #2980b9; }
+  .pants { fill: #7f8c8d; }
+  .shoe { fill: #1a1a1a; }
+  .club { stroke: #555; stroke-width: 2.5; fill: none; }
+  .glove { fill: #fff; }
+  .hat { fill: #2c3e50; }
+</style>
+
+<!-- Sky -->
+<rect width="680" height="520" class="sky"/>
+
+<!-- Sun (bright daytime) -->
+<circle cx="100" cy="80" r="46" class="sun"/>
+<line x1="100" y1="22" x2="100" y2="8" stroke="#ffe066" stroke-width="2.5" opacity="0.7"/>
+<line x1="142" y1="44" x2="152" y2="34" stroke="#ffe066" stroke-width="2.5" opacity="0.7"/>
+<line x1="158" y1="80" x2="172" y2="80" stroke="#ffe066" stroke-width="2.5" opacity="0.7"/>
+<line x1="142" y1="116" x2="152" y2="126" stroke="#ffe066" stroke-width="2.5" opacity="0.7"/>
+<line x1="58" y1="44" x2="48" y2="34" stroke="#ffe066" stroke-width="2.5" opacity="0.7"/>
+<line x1="42" y1="80" x2="28" y2="80" stroke="#ffe066" stroke-width="2.5" opacity="0.7"/>
+<line x1="58" y1="116" x2="48" y2="126" stroke="#ffe066" stroke-width="2.5" opacity="0.7"/>
+
+<!-- Clouds -->
+<ellipse cx="300" cy="70" rx="70" ry="22" class="cloud"/>
+<ellipse cx="340" cy="58" rx="45" ry="18" class="cloud"/>
+<ellipse cx="260" cy="62" rx="38" ry="15" class="cloud"/>
+<ellipse cx="520" cy="100" rx="55" ry="18" class="cloud"/>
+<ellipse cx="555" cy="90" rx="36" ry="15" class="cloud"/>
+<ellipse cx="490" cy="95" rx="32" ry="13" class="cloud"/>
+
+<!-- Hills -->
+<path d="M0 420 Q170 320 340 360 Q510 400 680 310 L680 520 L0 520 Z" class="hill1"/>
+<path d="M0 460 Q120 380 260 400 Q400 420 540 370 Q610 345 680 360 L680 520 L0 520 Z" class="hill2"/>
+<path d="M0 490 Q100 450 220 460 Q340 470 460 440 Q560 415 680 430 L680 520 L0 520 Z" class="hill3"/>
+
+<!-- Ball flight arcs -->
+<path d="M130 370 Q230 200 390 260" class="arc"/>
+<path d="M130 370 Q250 180 410 245" class="arc" opacity="0.2"/>
+<path d="M130 370 Q240 380 390 260" class="arc2"/>
+
+<!-- Flag -->
+<line x1="390" y1="260" x2="390" y2="370" class="flag-pole"/>
+<polygon points="390,260 420,272 390,284" class="flag-fill"/>
+<ellipse cx="390" cy="372" rx="12" ry="4" class="hole"/>
+
+<!-- Golf balls along flight path -->
+<circle cx="130" cy="370" r="7" class="ball"/>
+<circle cx="220" cy="290" r="5" class="ball" opacity="0.6"/>
+<circle cx="310" cy="258" r="4" class="ball" opacity="0.4"/>
+
+<!-- Background decorative balls -->
+<circle cx="500" cy="400" r="5" class="ball" opacity="0.6"/>
+<circle cx="600" cy="445" r="3" class="ball" opacity="0.5"/>
+
+<!-- ======= GOLFER (mid follow-through swing, right-handed) ======= -->
+<!-- Positioned around x=130, y=310–390 -->
+
+<!-- Legs / Pants -->
+<!-- Left leg (weight shifted forward, slightly bent) -->
+<line x1="160" y1="370" x2="150" y2="400" stroke="#7f8c8d" stroke-width="10" stroke-linecap="round"/>
+<!-- Right leg (back leg, heel up) -->
+<line x1="160" y1="370" x2="175" y2="398" stroke="#7f8c8d" stroke-width="10" stroke-linecap="round"/>
+
+<!-- Shoes -->
+<ellipse cx="148" cy="402" rx="10" ry="5" class="shoe"/>
+<ellipse cx="177" cy="400" rx="9" ry="5" class="shoe"/>
+
+<!-- Torso (twisted into follow-through) -->
+<ellipse cx="158" cy="345" rx="16" ry="26" class="shirt" transform="rotate(-10 158 345)"/>
+
+<!-- Left arm (extended up and across — follow-through) -->
+<line x1="155" y1="330" x2="130" y2="300" stroke="#2980b9" stroke-width="9" stroke-linecap="round"/>
+<line x1="130" y1="300" x2="112" y2="278" stroke="#f5cba7" stroke-width="8" stroke-linecap="round"/>
+
+<!-- Right arm (tucked near chest in follow-through) -->
+<line x1="162" y1="332" x2="150" y2="312" stroke="#2980b9" stroke-width="9" stroke-linecap="round"/>
+<line x1="150" y1="312" x2="140" y2="295" stroke="#f5cba7" stroke-width="8" stroke-linecap="round"/>
+
+<!-- Club shaft (follow-through — wrapping behind) -->
+<path d="M112 278 Q108 268 118 255 Q130 240 145 248" class="club" stroke-linecap="round"/>
+
+<!-- Club head -->
+<rect x="141" y="243" width="14" height="9" rx="3" fill="#888" transform="rotate(-20 141 243)"/>
+
+<!-- Gloves on hands -->
+<circle cx="112" cy="278" r="5" class="glove"/>
+<circle cx="140" cy="295" r="5" class="glove"/>
+
+<!-- Head -->
+<circle cx="162" cy="312" r="14" class="skin"/>
+
+<!-- Hat -->
+<ellipse cx="162" cy="302" rx="16" ry="5" class="hat"/>
+<path d="M148 302 Q162 290 176 302" fill="#2c3e50"/>
+<!-- Hat brim (forward facing, follow-through direction) -->
+<rect x="146" y="300" width="12" height="4" rx="2" fill="#2c3e50" transform="rotate(-5 146 300)"/>
+
+<!-- Face detail (looking left, toward flag) -->
+<circle cx="157" cy="314" r="2" fill="#555"/>
+</svg>
